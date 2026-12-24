@@ -1,0 +1,14 @@
+/vendor
+/node_modules
+/public/hot
+/storage/logs/*.log
+/database/database.sqlite
+/.idea
+/.vscode
+/.claude
+/tests
+Homestead.json
+Homestead.yaml
+.env
+.env.*
+.vercel
