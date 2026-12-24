@@ -2,8 +2,8 @@
     "$schema": "https://openapi.vercel.sh/vercel.json",
     "framework": null,
     "installCommand": "echo 'skip npm install'",
-    "buildCommand": "echo 'assets are prebuilt in public/build'",
-    "outputDirectory": "public",
+    "buildCommand": "rm -rf dist && mkdir dist && cp -r public/build public/favicon.ico public/favicon.svg public/apple-touch-icon.png public/robots.txt dist/",
+    "outputDirectory": "dist",
     "regions": ["iad1"],
     "functions": {
         "api/index.php": {
